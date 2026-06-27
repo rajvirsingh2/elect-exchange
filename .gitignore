@@ -1,0 +1,45 @@
+# Build trees
+/build/
+/cmake-build-*/
+/out/
+
+# CMake / compile DB
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+.cache/
+
+# Profiling & artifacts
+perf.data*
+*.o
+*.a
+*.so
+*.log
+callgrind.out.*
+flamegraph*.svg
+
+# Persistence artifacts (binary event logs are runtime data, not source)
+*.eventlog
+data/
+
+# Obsidian local workspace state (keep notes, ignore per-machine state)
+docs/vault/.obsidian/workspace*.json
+docs/vault/.obsidian/cache/
+docs/vault/.trash/
+
+# Python bridge artifacts
+__pycache__/
+*.pyc
+
+# Agent session internals
+.claude/
+
+# Graphify regenerable cache (keep graph.json + report + wiki)
+graphify-out/cache/

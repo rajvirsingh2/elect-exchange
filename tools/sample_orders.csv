@@ -1,0 +1,12 @@
+# Elect Exchange sample order batch
+# columns: symbol,side,price,qty[,tif][,client]
+#   tif    = gtc (default) | ioc | fok
+#   client = 1..16 (default 1)
+symbol,side,price,qty,tif,client
+1,sell,1.0600,40,gtc,1
+1,sell,1.0550,60,gtc,2
+1,buy,1.0550,70,ioc,3
+1,buy,1.0600,200,fok,4
+2,sell,0.9950,120,gtc,1
+2,buy,0.9950,80,gtc,5
+2,buy,0.9900,100,gtc,6

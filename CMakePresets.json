@@ -1,0 +1,62 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "generator": "Ninja",
+      "cacheVariables": {
+        "CMAKE_CXX_COMPILER": "clang++",
+        "EXCHANGE_BUILD_TESTS": "ON",
+        "EXCHANGE_BUILD_BENCHMARKS": "ON"
+      }
+    },
+    {
+      "name": "dev",
+      "displayName": "Dev (Debug + ASan/UBSan, native off)",
+      "inherits": "base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "EXCHANGE_ENABLE_ASAN": "ON",
+        "EXCHANGE_ENABLE_NATIVE": "OFF"
+      }
+    },
+    {
+      "name": "bench",
+      "displayName": "Bench (Release + native + LTO, no sanitizers)",
+      "inherits": "base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+        "EXCHANGE_ENABLE_NATIVE": "ON",
+        "EXCHANGE_ENABLE_LTO": "ON",
+        "EXCHANGE_ENABLE_ASAN": "OFF"
+      }
+    },
+    {
+      "name": "relwithdebinfo",
+      "displayName": "RelWithDebInfo (profiling with perf)",
+      "inherits": "base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "EXCHANGE_ENABLE_NATIVE": "ON",
+        "EXCHANGE_ENABLE_LTO": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "dev",            "configurePreset": "dev" },
+    { "name": "bench",          "configurePreset": "bench" },
+    { "name": "relwithdebinfo", "configurePreset": "relwithdebinfo" }
+  ],
+  "testPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error", "stopOnFailure": false }
+    }
+  ]
+}

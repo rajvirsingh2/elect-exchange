@@ -1,0 +1,367 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1781999379.1844718,
+    "ast_hash": "7bf81dca0376bde3a32244b82bc7cbc0",
+    "semantic_hash": "7bf81dca0376bde3a32244b82bc7cbc0"
+  },
+  "CMakePresets.json": {
+    "mtime": 1781997774.7750478,
+    "ast_hash": "8c8c38db0799b5ce76102f4e0e34e433",
+    "semantic_hash": "8c8c38db0799b5ce76102f4e0e34e433"
+  },
+  "benchmarks/core_bench.cpp": {
+    "mtime": 1782015914.054238,
+    "ast_hash": "afa3ed4469946f563538fbaf577ab3f4",
+    "semantic_hash": "afa3ed4469946f563538fbaf577ab3f4"
+  },
+  "docs/vault/.obsidian/app.json": {
+    "mtime": 1781998887.0803995,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  "docs/vault/.obsidian/appearance.json": {
+    "mtime": 1781998887.0826368,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  "docs/vault/.obsidian/core-plugins.json": {
+    "mtime": 1781998886.6639812,
+    "ast_hash": "7c877bea49eaeabb100563bd157b9051",
+    "semantic_hash": "7c877bea49eaeabb100563bd157b9051"
+  },
+  "libs/core/include/exchange/core/types.hpp": {
+    "mtime": 1781997813.8159163,
+    "ast_hash": "5a240d42f9b7111c20d5acfe01391d45",
+    "semantic_hash": "5a240d42f9b7111c20d5acfe01391d45"
+  },
+  "libs/core/tests/types_test.cpp": {
+    "mtime": 1781997833.3480742,
+    "ast_hash": "9db357d1e390444f7dd87c7c067876f3",
+    "semantic_hash": "9db357d1e390444f7dd87c7c067876f3"
+  },
+  "apps/exchange_server/main.cpp": {
+    "mtime": 1782004902.0489335,
+    "ast_hash": "b08b9385b4bc32c45b18473d35bbede1",
+    "semantic_hash": "b08b9385b4bc32c45b18473d35bbede1"
+  },
+  "benchmarks/matching_bench.cpp": {
+    "mtime": 1782016662.7556493,
+    "ast_hash": "0520bd9155b32502d26e42a62b380295",
+    "semantic_hash": "0520bd9155b32502d26e42a62b380295"
+  },
+  "benchmarks/runtime_bench.cpp": {
+    "mtime": 1782007491.4981287,
+    "ast_hash": "abfc901b32ed244823d424097435255e",
+    "semantic_hash": "abfc901b32ed244823d424097435255e"
+  },
+  "libs/core/include/exchange/core/spsc_ring.hpp": {
+    "mtime": 1781999659.5325608,
+    "ast_hash": "ff144071cdd573c56c8eb5d39c17bcbd",
+    "semantic_hash": "ff144071cdd573c56c8eb5d39c17bcbd"
+  },
+  "libs/core/tests/spsc_ring_test.cpp": {
+    "mtime": 1781999683.0633526,
+    "ast_hash": "4100bf8280d3c9e4e3265bfc6d743d63",
+    "semantic_hash": "4100bf8280d3c9e4e3265bfc6d743d63"
+  },
+  "libs/engine/include/exchange/engine/engine.hpp": {
+    "mtime": 1782004579.7391288,
+    "ast_hash": "573143a1c3cf9d0bea1f26d079ce044e",
+    "semantic_hash": "573143a1c3cf9d0bea1f26d079ce044e"
+  },
+  "libs/engine/tests/engine_test.cpp": {
+    "mtime": 1782004690.143069,
+    "ast_hash": "55b1572c94d2b7c6924959b20f903cc6",
+    "semantic_hash": "55b1572c94d2b7c6924959b20f903cc6"
+  },
+  "libs/gateway/include/exchange/gateway/epoll_server.hpp": {
+    "mtime": 1782007829.8333259,
+    "ast_hash": "83b46369c16fb525b4c257a96e3a13f9",
+    "semantic_hash": "83b46369c16fb525b4c257a96e3a13f9"
+  },
+  "libs/gateway/include/exchange/gateway/frame.hpp": {
+    "mtime": 1782006730.173728,
+    "ast_hash": "2dcbc7f343650da71fdff38144d4db81",
+    "semantic_hash": "2dcbc7f343650da71fdff38144d4db81"
+  },
+  "libs/gateway/include/exchange/gateway/protocol.hpp": {
+    "mtime": 1782018186.856189,
+    "ast_hash": "e79485d9d57a48df36fd8de56a073b7c",
+    "semantic_hash": "e79485d9d57a48df36fd8de56a073b7c"
+  },
+  "libs/gateway/tests/epoll_server_test.cpp": {
+    "mtime": 1782006808.388143,
+    "ast_hash": "56f9640b32a50ebb63ce2cb5ec5f91f6",
+    "semantic_hash": "56f9640b32a50ebb63ce2cb5ec5f91f6"
+  },
+  "libs/gateway/tests/frame_test.cpp": {
+    "mtime": 1782006808.3805964,
+    "ast_hash": "373599c793088977533ced517c59d3ea",
+    "semantic_hash": "373599c793088977533ced517c59d3ea"
+  },
+  "libs/marketdata/include/exchange/marketdata/market_data.hpp": {
+    "mtime": 1782003037.915069,
+    "ast_hash": "314d65a2caf32d4455ae00408104207e",
+    "semantic_hash": "314d65a2caf32d4455ae00408104207e"
+  },
+  "libs/marketdata/tests/market_data_test.cpp": {
+    "mtime": 1782003068.3269496,
+    "ast_hash": "48c93ea2b2a15f34ced58413478f52da",
+    "semantic_hash": "48c93ea2b2a15f34ced58413478f52da"
+  },
+  "libs/matching/include/exchange/matching/order_book.hpp": {
+    "mtime": 1782016933.8682394,
+    "ast_hash": "28aad451e1127c0cbc4328187941c6e2",
+    "semantic_hash": "28aad451e1127c0cbc4328187941c6e2"
+  },
+  "libs/matching/include/exchange/matching/types.hpp": {
+    "mtime": 1782004487.7520313,
+    "ast_hash": "2ad7a30eb91ec6148d2dc53264210511",
+    "semantic_hash": "2ad7a30eb91ec6148d2dc53264210511"
+  },
+  "libs/matching/tests/order_book_test.cpp": {
+    "mtime": 1782016392.4378314,
+    "ast_hash": "b48ef7debaf301ceae4199b99c9b6780",
+    "semantic_hash": "b48ef7debaf301ceae4199b99c9b6780"
+  },
+  "libs/persistence/include/exchange/persistence/event_log.hpp": {
+    "mtime": 1782000892.6031902,
+    "ast_hash": "77087ba327123772d852be097eb590b5",
+    "semantic_hash": "77087ba327123772d852be097eb590b5"
+  },
+  "libs/persistence/include/exchange/persistence/events.hpp": {
+    "mtime": 1782004544.48252,
+    "ast_hash": "a26aaf00890c56eb0735f885e26f09ba",
+    "semantic_hash": "a26aaf00890c56eb0735f885e26f09ba"
+  },
+  "libs/persistence/tests/event_log_test.cpp": {
+    "mtime": 1782000951.3474965,
+    "ast_hash": "51a2e75385f0ed9f3b380159d7a3e019",
+    "semantic_hash": "51a2e75385f0ed9f3b380159d7a3e019"
+  },
+  "libs/risk/include/exchange/risk/risk_engine.hpp": {
+    "mtime": 1782002315.4678178,
+    "ast_hash": "89255d377c7a9956e44a690b2ca03ed6",
+    "semantic_hash": "89255d377c7a9956e44a690b2ca03ed6"
+  },
+  "libs/risk/tests/risk_engine_test.cpp": {
+    "mtime": 1782002351.9114728,
+    "ast_hash": "598526329e330662e53a63ad017a3078",
+    "semantic_hash": "598526329e330662e53a63ad017a3078"
+  },
+  "libs/runtime/include/exchange/runtime/affinity.hpp": {
+    "mtime": 1782007394.545981,
+    "ast_hash": "5ac87683df215e1cfda015fdbcb32528",
+    "semantic_hash": "5ac87683df215e1cfda015fdbcb32528"
+  },
+  "libs/runtime/include/exchange/runtime/matching_worker.hpp": {
+    "mtime": 1782007414.6293428,
+    "ast_hash": "93d0375343ff28d2beaf40575af145a8",
+    "semantic_hash": "93d0375343ff28d2beaf40575af145a8"
+  },
+  "libs/runtime/include/exchange/runtime/threaded_exchange.hpp": {
+    "mtime": 1782007859.691056,
+    "ast_hash": "fe20b71eb4f03b8e13e082cc70ae697e",
+    "semantic_hash": "fe20b71eb4f03b8e13e082cc70ae697e"
+  },
+  "libs/runtime/tests/matching_worker_test.cpp": {
+    "mtime": 1782007464.4155426,
+    "ast_hash": "350c68b7f9497e1605fcd86b44e3d6cb",
+    "semantic_hash": "350c68b7f9497e1605fcd86b44e3d6cb"
+  },
+  "libs/runtime/tests/threaded_exchange_test.cpp": {
+    "mtime": 1782007921.8693972,
+    "ast_hash": "96ba752cfb01fcfa75454820ec5c0c85",
+    "semantic_hash": "96ba752cfb01fcfa75454820ec5c0c85"
+  },
+  "libs/server/include/exchange/server/order_entry.hpp": {
+    "mtime": 1782007128.2766767,
+    "ast_hash": "e0dfcc4f8ac48b3c430f1810692673e5",
+    "semantic_hash": "e0dfcc4f8ac48b3c430f1810692673e5"
+  },
+  "libs/server/tests/order_entry_test.cpp": {
+    "mtime": 1782007161.2121708,
+    "ast_hash": "61ad43f998cd5236edf693266064a425",
+    "semantic_hash": "61ad43f998cd5236edf693266064a425"
+  },
+  "CLAUDE.md": {
+    "mtime": 1781999379.1844718,
+    "ast_hash": "8a6643a420fdad6bfb583523bc6cef16",
+    "semantic_hash": "8a6643a420fdad6bfb583523bc6cef16"
+  },
+  "README.md": {
+    "mtime": 1781997856.1286197,
+    "ast_hash": "b07cd336cc4846c106e629caf933df0c",
+    "semantic_hash": "b07cd336cc4846c106e629caf933df0c"
+  },
+  "docs/vault/00-Architecture/Order-Lifecycle-Sequence.md": {
+    "mtime": 1781997989.0212746,
+    "ast_hash": "acafdf66d6b8de08ecebe7054b381d19",
+    "semantic_hash": "acafdf66d6b8de08ecebe7054b381d19"
+  },
+  "docs/vault/00-Architecture/System-Overview.md": {
+    "mtime": 1781997971.9889438,
+    "ast_hash": "369a778f8ecc06da06bed37b2fa5dff0",
+    "semantic_hash": "369a778f8ecc06da06bed37b2fa5dff0"
+  },
+  "docs/vault/20-Event-Schemas/Events.md": {
+    "mtime": 1781997936.1387863,
+    "ast_hash": "b4aa3c895beb867baf1f85e60cc3e7f6",
+    "semantic_hash": "b4aa3c895beb867baf1f85e60cc3e7f6"
+  },
+  "docs/vault/40-ADRs/ADR-0001-fixed-point-price.md": {
+    "mtime": 1781997920.960704,
+    "ast_hash": "63af427d71d9343c027fa6e8c40d7a08",
+    "semantic_hash": "63af427d71d9343c027fa6e8c40d7a08"
+  },
+  "docs/vault/README.md": {
+    "mtime": 1781997879.2236445,
+    "ast_hash": "46188d87c99e203ae0b6c1a2f8a6a459",
+    "semantic_hash": "46188d87c99e203ae0b6c1a2f8a6a459"
+  },
+  "libs/core/include/exchange/core/flat_hash_index.hpp": {
+    "mtime": 1782016864.1928687,
+    "ast_hash": "0c2a0b0a771f553084b743f559f607ce",
+    "semantic_hash": "0c2a0b0a771f553084b743f559f607ce"
+  },
+  "libs/core/include/exchange/core/mpmc_ring.hpp": {
+    "mtime": 1782015861.158949,
+    "ast_hash": "54eda6a02c3fb75e42832557c67be850",
+    "semantic_hash": "54eda6a02c3fb75e42832557c67be850"
+  },
+  "libs/core/tests/flat_hash_index_test.cpp": {
+    "mtime": 1782016894.752977,
+    "ast_hash": "70560ff94d12043f899dec9c0bda83f5",
+    "semantic_hash": "70560ff94d12043f899dec9c0bda83f5"
+  },
+  "libs/core/tests/mpmc_ring_test.cpp": {
+    "mtime": 1782015887.946496,
+    "ast_hash": "1286df6dbc65e9a987eaa63f0938d2a7",
+    "semantic_hash": "1286df6dbc65e9a987eaa63f0938d2a7"
+  },
+  "libs/runtime/include/exchange/runtime/mpmc_matching_worker.hpp": {
+    "mtime": 1782016095.350623,
+    "ast_hash": "bbbf82283b84bea3d0db1633ad94e8ea",
+    "semantic_hash": "bbbf82283b84bea3d0db1633ad94e8ea"
+  },
+  "libs/runtime/include/exchange/runtime/sharded_matcher.hpp": {
+    "mtime": 1782018211.9823434,
+    "ast_hash": "b8f4278ef4d6a9b223af1175feba2f0b",
+    "semantic_hash": "b8f4278ef4d6a9b223af1175feba2f0b"
+  },
+  "libs/runtime/tests/mpmc_ingress_test.cpp": {
+    "mtime": 1782016119.8528767,
+    "ast_hash": "94109f854e4a2ab62ce64e554b2a0bfc",
+    "semantic_hash": "94109f854e4a2ab62ce64e554b2a0bfc"
+  },
+  "libs/runtime/tests/sharded_matcher_test.cpp": {
+    "mtime": 1782018243.5278933,
+    "ast_hash": "d2c65a29c0881df66dcfb4cd6b52df08",
+    "semantic_hash": "d2c65a29c0881df66dcfb4cd6b52df08"
+  },
+  "CMakeLists.txt": {
+    "mtime": 1782007491.4858274,
+    "ast_hash": "fc262c44c2692d41d1f4313b1beceae5",
+    "semantic_hash": "fc262c44c2692d41d1f4313b1beceae5"
+  },
+  "apps/exchange_server/CMakeLists.txt": {
+    "mtime": 1782004723.6584105,
+    "ast_hash": "095573a5fbf85c5f6bd68b6c2a15274a",
+    "semantic_hash": "095573a5fbf85c5f6bd68b6c2a15274a"
+  },
+  "docs/vault/10-Components/Engine.md": {
+    "mtime": 1782004995.3738887,
+    "ast_hash": "cef30520f954dbb099f9873dbbe24908",
+    "semantic_hash": "cef30520f954dbb099f9873dbbe24908"
+  },
+  "docs/vault/10-Components/Gateway.md": {
+    "mtime": 1782006926.4904492,
+    "ast_hash": "910242411e57f6cb9f23165619695dce",
+    "semantic_hash": "910242411e57f6cb9f23165619695dce"
+  },
+  "docs/vault/10-Components/Market-Data-Publisher.md": {
+    "mtime": 1782003172.2674832,
+    "ast_hash": "f60f63b5c0201fb7317e5ce91a21ab44",
+    "semantic_hash": "f60f63b5c0201fb7317e5ce91a21ab44"
+  },
+  "docs/vault/10-Components/Matching-Engine.md": {
+    "mtime": 1782000732.1980703,
+    "ast_hash": "433f09f79cbbac986fa4656c9f982c3c",
+    "semantic_hash": "433f09f79cbbac986fa4656c9f982c3c"
+  },
+  "docs/vault/10-Components/Persistence.md": {
+    "mtime": 1782001020.218482,
+    "ast_hash": "a7ee64dc857791e7fcf5f1e7d0308650",
+    "semantic_hash": "a7ee64dc857791e7fcf5f1e7d0308650"
+  },
+  "docs/vault/10-Components/Risk-Engine.md": {
+    "mtime": 1782002899.1731815,
+    "ast_hash": "b8274b273b57e9ee19224e69a8d69ebb",
+    "semantic_hash": "b8274b273b57e9ee19224e69a8d69ebb"
+  },
+  "docs/vault/10-Components/Runtime.md": {
+    "mtime": 1782007620.6338549,
+    "ast_hash": "1dbdebe9f07e0f3d3b3e399471f0cae1",
+    "semantic_hash": "1dbdebe9f07e0f3d3b3e399471f0cae1"
+  },
+  "docs/vault/10-Components/SPSC-Ring.md": {
+    "mtime": 1781999838.3719275,
+    "ast_hash": "87b5e95a5402a17ae8b821db7978ec55",
+    "semantic_hash": "87b5e95a5402a17ae8b821db7978ec55"
+  },
+  "docs/vault/40-ADRs/ADR-0002-spsc-ring-design.md": {
+    "mtime": 1781999853.883048,
+    "ast_hash": "9497d8737d5123aeb0387d3153662eaa",
+    "semantic_hash": "9497d8737d5123aeb0387d3153662eaa"
+  },
+  "docs/vault/40-ADRs/ADR-0003-orderbook-array-of-levels.md": {
+    "mtime": 1782000707.811992,
+    "ast_hash": "c9dc387e79136b202a5e18e9148f761a",
+    "semantic_hash": "c9dc387e79136b202a5e18e9148f761a"
+  },
+  "docs/vault/40-ADRs/ADR-0007-engine-orchestration.md": {
+    "mtime": 1782004995.367882,
+    "ast_hash": "b8f75dac15aa0610fc0631f6a2c0a976",
+    "semantic_hash": "b8f75dac15aa0610fc0631f6a2c0a976"
+  },
+  "docs/vault/40-ADRs/ADR-0010-threading-model.md": {
+    "mtime": 1782007620.62786,
+    "ast_hash": "cae97e91f8a2d6c1054a294f5554108c",
+    "semantic_hash": "cae97e91f8a2d6c1054a294f5554108c"
+  },
+  "libs/engine/CMakeLists.txt": {
+    "mtime": 1782004627.4366193,
+    "ast_hash": "5d00c3f72020e01cc0b8f2aa17e10325",
+    "semantic_hash": "5d00c3f72020e01cc0b8f2aa17e10325"
+  },
+  "libs/gateway/CMakeLists.txt": {
+    "mtime": 1782006816.5313182,
+    "ast_hash": "e55da3955ab9254a68399a42d8785488",
+    "semantic_hash": "e55da3955ab9254a68399a42d8785488"
+  },
+  "libs/marketdata/CMakeLists.txt": {
+    "mtime": 1782003075.9064672,
+    "ast_hash": "11218ef39867946264afe6ac9de7df85",
+    "semantic_hash": "11218ef39867946264afe6ac9de7df85"
+  },
+  "libs/matching/CMakeLists.txt": {
+    "mtime": 1782000339.2132106,
+    "ast_hash": "96dc349bc7ff01e95d297c06470bf4fa",
+    "semantic_hash": "96dc349bc7ff01e95d297c06470bf4fa"
+  },
+  "libs/persistence/CMakeLists.txt": {
+    "mtime": 1782000951.3775063,
+    "ast_hash": "4a8e7b180f44895753300bf16eb6f78e",
+    "semantic_hash": "4a8e7b180f44895753300bf16eb6f78e"
+  },
+  "libs/risk/CMakeLists.txt": {
+    "mtime": 1782002363.0280795,
+    "ast_hash": "64be32747b224026902af82b9459f3c0",
+    "semantic_hash": "64be32747b224026902af82b9459f3c0"
+  },
+  "libs/server/CMakeLists.txt": {
+    "mtime": 1782007195.1233773,
+    "ast_hash": "10201022f6aae7cde576e6776f8b571e",
+    "semantic_hash": "10201022f6aae7cde576e6776f8b571e"
+  }
+}

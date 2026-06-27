@@ -1,0 +1,20 @@
+# Elect Exchange — house style (LLVM-derived, 4-space, 100 col)
+BasedOnStyle:        LLVM
+Standard:            c++20
+ColumnLimit:         100
+IndentWidth:         4
+TabWidth:            4
+UseTab:              Never
+NamespaceIndentation: None
+PointerAlignment:    Left
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+BinPackArguments:    false
+BinPackParameters:   false
+BreakBeforeBraces:   Attach
+FixNamespaceComments: true
+IncludeBlocks:       Regroup
+SortIncludes:        CaseSensitive
+SeparateDefinitionBlocks: Always
